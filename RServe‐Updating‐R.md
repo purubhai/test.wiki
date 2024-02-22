@@ -1,0 +1,3 @@
+To update R, follow the instructions outlined in the [Configuring Server](Configuring-Server) wiki page under the section [Install and Configure R](Configuring-Server#install-and-configure-r). Substitute version numbers and links as needed, and remember to do all work under the work account wa01070. All packages need to be reinstalled with each version change (as described in the documentation linked above). 
+
+Remember to update the R path in the `/apps/clir/applications/cliRserve/appsettings.json` file.
